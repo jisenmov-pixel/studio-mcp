@@ -1,0 +1,30 @@
+# Credentials and local state
+config.json
+tokens.json*
+usage.json*
+post_map.json*
+*.lock
+.studio-mcp/
+.env
+.env.*
+client_secret*.json
+
+# Python
+.venv/
+venv/
+__pycache__/
+*.py[cod]
+*.egg-info/
+build/
+dist/
+.pytest_cache/
+.coverage
+
+# Media and OS files
+*.mp4
+*.m4v
+*.mov
+*.webm
+.DS_Store
+.vscode/
+.idea/

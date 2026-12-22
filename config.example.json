@@ -1,0 +1,8 @@
+{
+  "youtube":   { "client_id": "", "client_secret": "" },
+  "instagram": { "app_id": "", "app_secret": "", "ig_user_id": "", "graph_version": "v23.0" },
+  "tiktok":    { "client_key": "", "client_secret": "" },
+  "oauth_port": 53682,
+  "daily_limits": { "youtube": 6, "instagram": 25, "tiktok": 10 },
+  "duplicate_window_seconds": 600
+}
